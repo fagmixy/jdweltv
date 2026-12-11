@@ -1,0 +1,3 @@
+-keep class com.jdwel.tv.** { *; }
+-keepattributes JavascriptInterface
+-keepattributes *Annotation*
