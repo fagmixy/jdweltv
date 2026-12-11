@@ -51,4 +51,42 @@
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:orientation="horizontal" android:layout_marginBottom="24dp">
             <Button android:id="@+id/btnLangAr" style="@style/SettingsOption" android:text="العربية" />
-            <Button android:id="@+id/btnLangEn" style="@
+            <Button android:id="@+id/btnLangEn" style="@style/SettingsOption" android:text="English" />
+        </LinearLayout>
+
+        <!-- حجب الإعلانات -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="حجب الإعلانات" android:textColor="#9A9A9A" android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnToggleAds" style="@style/SettingsToggle"
+            android:text="● مفعّل" android:layout_marginBottom="24dp" />
+
+        <!-- التنبيهات -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="تنبيهات المباريات" android:textColor="#9A9A9A" android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnToggleNotif" style="@style/SettingsToggle"
+            android:text="○ معطّل" android:layout_marginBottom="24dp" />
+
+        <!-- التحديث -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="تحديث النتائج تلقائياً" android:textColor="#9A9A9A" android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="24dp">
+            <Button android:id="@+id/btnRefreshOff" style="@style/SettingsOption" android:text="إيقاف" />
+            <Button android:id="@+id/btnRefresh1m" style="@style/SettingsOption" android:text="كل دقيقة" />
+            <Button android:id="@+id/btnRefresh5m" style="@style/SettingsOption" android:text="كل 5 دقائق" />
+        </LinearLayout>
+
+        <!-- أزرار سفلية -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="16dp">
+            <Button android:id="@+id/btnReset" style="@style/SettingsOption"
+                android:text="استعادة الافتراضي" />
+            <Button android:id="@+id/btnDone" style="@style/SettingsOption"
+                android:text="تم" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
