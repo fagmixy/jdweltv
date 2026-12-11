@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E0E0E"
+    android:padding="32dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚙️ الإعدادات"
+            android:textColor="#F2F2F2"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- الثيم -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="المظهر" android:textColor="#9A9A9A" android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="24dp">
+            <Button android:id="@+id/btnThemeDark" style="@style/SettingsOption"
+                android:text="🌙 داكن" />
+            <Button android:id="@+id/btnThemeDarker" style="@style/SettingsOption"
+                android:text="⚫ داكن جداً" />
+            <Button android:id="@+id/btnThemeSystem" style="@style/SettingsOption"
+                android:text="🖥️ النظام" />
+        </LinearLayout>
+
+        <!-- حجم النص -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="حجم النص" android:textColor="#9A9A9A" android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="24dp">
+            <Button android:id="@+id/btnTextNormal" style="@style/SettingsOption" android:text="عادي" />
+            <Button android:id="@+id/btnTextLarge" style="@style/SettingsOption" android:text="كبير" />
+            <Button android:id="@+id/btnTextXLarge" style="@style/SettingsOption" android:text="كبير جداً" />
+        </LinearLayout>
+
+        <!-- اللغة -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="اللغة" android:textColor="#9A9A9A" android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="24dp">
+            <Button android:id="@+id/btnLangAr" style="@style/SettingsOption" android:text="العربية" />
+            <Button android:id="@+id/btnLangEn" style="@
